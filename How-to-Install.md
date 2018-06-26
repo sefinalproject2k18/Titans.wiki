@@ -10,11 +10,11 @@ before the installation you should have below Software's & Packages
 
 1. First you should the Open the Visual studio and Import the project.
 
-2. Expand the project and Open the connectionhub.js file. 
+2. Expand the project and navigate to the Game Engine folder then Open the connectionHub.js file. 
 
 3. Open the command prompt from you machine.
 
-4. Give the path of the connectionhub.js file and press the Enter.
+4. Give the path of the connectionHub.js file and press the Enter.
 
 5. Now You can see the It will display "listening port:8080" connection successful message.
 
