@@ -2,7 +2,7 @@
 
 before the installation you should have below Software's & Packages
 
-1.You should have Visual Studio 2017 or 2015 in your machine
+1.You should have Visual Studio 2017 or 2015 in your machine.
 
 2.you should have to installed the Node.js LTS version or Current Version(most recomanded LTS).
 
