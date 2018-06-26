@@ -14,4 +14,5 @@ before the installation you should have below Software's & Packages
 5. Now You can see the It will display "listening port:8080" connection successful message.
 6. Now Click the Run button in your Visual studio.
 7. Then It will open the home page.
-8. Click let's play button.(this is multiplayer game so you should wait for other 4 players )
+8. Click let's play button.
+   (this is multiplayer game so you should wait  other 4 players for log in to this game then you can play it).
